@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title><link rel="stylesheet" href="site.css">
+</head>
+<body>
+    <script>
+let ultimoScroll = 0;
+const menu = document.querySelector('.mae1');
+
+window.addEventListener('scroll', () => {
+    let scrollAtual = window.pageYOffset;
+
+    if (scrollAtual > ultimoScroll) {
+        // descendo
+        menu.style.top = '-9rem';
+    } else {
+        // subindo
+        menu.style.top = '0';
+    }
+
+    ultimoScroll = scrollAtual;
+});
+</script>
+    <section>
+        <div class="mae1">
+        <div class="logo"> <img src="logo frei png.png" alt=""> 
+<p>
+INSTITUTO SOCIAL
+NOSSA SENHORA
+DE FÁTIMA</p></div>
+        <div class="frase"> </div>
+        <div></div>
+        <div></div>
+        </div>
+    </section>
+
+</body>
+</html>
