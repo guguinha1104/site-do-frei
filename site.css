@@ -259,7 +259,7 @@ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 .nove{
      display: flex;
     justify-content: center;
-    margin-left: -6rem;
+    margin-left: -8rem;
     color: white;
     font-size: 2rem;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -268,76 +268,10 @@ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 .env{
     display: flex;
     margin-top: 1.2rem;
-    margin-left: -0.3rem;
     position: relative;
     left: -30px;
 color: rgba(211, 207, 207, 0.664);
 font-size: 1rem;
 text-align: center;
 font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-width: 12rem;
-}
-
-/* Parte tres */
-
-.tio{
-    margin-top: 6rem;
-    margin-left: 2rem;
-}
-
-/* Primeiro bloco */
-
-.part1{
-    width: 22rem;
-    height: auto;
-    background-color: blueviolet;
-    border-radius: 12px;
-    padding: 0.5re;
-}
-
-.tituluzinho{
-    display: flex;
-    flex-direction: row;
-    gap: 1rem;
-    color: #0524cf;
-}
-
- .segupart{
-    margin-top: 7rem;
-    
- }
-
- .butau{
-    margin-top: 2rem;
- }
-
- .butau p{
-    color: white;
-    font-size: 20px;
-    display: flex;
-    justify-content: center;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    border: 2px solid blue;
-    background-color: blue  ;
-    width: 8rem;                                         
-    margin-left: 1rem;
-    border-radius: 10px;
-
- }
- 
-
- /* Segundo bloco */
-
-.part2{
-    width: 22rem;
-    height: auto;
-    background-color:green ;
-}
-
-/* Terceiro bloco */
-
-.part3{
-    width: 22rem;
-    height: auto;
-    background-color: darkorange;
 }
