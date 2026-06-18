@@ -375,10 +375,12 @@ p{
     display: flex;
     flex-direction: column;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ 
 }
 
 .li{
-    border: 2px solid black;
+    box-shadow: 0.5rem 0.5rem 0.5rem rgb(231,231,231);
+    border: 2px solid rgb(231, 231, 231);
     margin: 1rem;
     background-color: white;
     border-radius:4.9px;
@@ -409,30 +411,63 @@ p{
     margin-top: 4rem;
 }
 
+.Ricardo img{
+    position: relative;
+    right: 2rem;
+}
+
 /* Rodapé */
 
 footer{
     display: flex;
-    align-items: center;
+    align-items: start;
     margin-top: 8rem;
-    background-color: rgb(78, 76, 76);
-    height: 15rem;
+     background-image: linear-gradient(to right, #1a2876, #1a2876);
+    height: 20rem;
+    flex-direction: column;
+    justify-content: end;
+    
+    
+}
+
+.foter{
+    position: relative;
+    top: 8.5rem;
 }
 
 footer p{
-     color: #1a2876;
+     color: #fafafa;
    font-family: 'Montserrat', sans-serif;
    font-weight: 900;
    text-transform: uppercase;
-   width: 11rem;
-   height: 10rem;
+   width: 12.8rem;
+   height: 8rem;
    display: flex;
    align-items: center;
    justify-content: center;
+   padding: 1rem;
 }
 
-.ppai{
-    display: flex;
+.ppai img{
+   padding: 3rem;
+  position: relative;
+   top: 4rem;
+   left: -2rem
     
+}
+.creditos{
+    color: white;
+    width: 20rem;
+    padding: 1rem;
+}
+
+.contato {
+    position: relative;
+    left:37rem;
+}
+
+.cont{
+    font-size: 1.5rem;
+    color: white;
 }
 
